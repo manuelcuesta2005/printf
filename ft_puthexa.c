@@ -16,7 +16,7 @@ int	ft_puthexa(unsigned int number)
 	int		i;
 	int		nibble;
 	int		len;
-	char	hex[16] = "0123456789abcdef";
+	char	hex[] = "0123456789abcdef";
 	char	buffer[16];
 
 	if (number == 0)
@@ -39,7 +39,7 @@ int	ft_puthexa_mayus(unsigned int number)
 	int		i;
 	int		nibble;
 	int		len;
-	char	hex[16] = "0123456789ABCDEF";
+	char	hex[] = "0123456789ABCDEF";
 	char	buffer[16];
 
 	if (number == 0)
